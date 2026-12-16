@@ -27,7 +27,7 @@ CS21005/
 
 | Lab | Main concepts | Status |
 |---|---|---|
-| [Lab 4](OOP%20LAB%20PROGRAMS/LAB%2004/) | Awaiting original lab sheet | Pending |
+| [Lab 4](OOP%20LAB%20PROGRAMS/LAB%2004/) | Number representation, arrays, memory, large-number addition and strings | Added |
 | [Lab 5](OOP%20LAB%20PROGRAMS/LAB%2005/) | Matrix operations, properties, matrix exponentiation | Sheet organized |
 | [Lab 9](OOP%20LAB%20PROGRAMS/LAB%2009/) | Function overloading, operator overloading, fractions and complex numbers | Sheet organized |
 | [Lab 11](OOP%20LAB%20PROGRAMS/LAB%2011/) | Single, multilevel and multiple inheritance | Sheet organized |
