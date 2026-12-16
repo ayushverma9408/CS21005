@@ -17,7 +17,7 @@ CS21005/
 │   ├── LAB 08/                 # Time, contact/cart management, strings and statistics
 │   ├── LAB 09/                 # Function and operator overloading
 │   ├── LAB 10/                 # Single, multiple, multilevel and diamond inheritance
-│   └── LAB 11/                 # Existing inheritance coursework
+│   └── LAB 11/                 # Inheritance, polymorphism and virtual base classes
 │
 ├── LAB PROGRAMS_/              # Earlier C programming work, preserved as-is
 │   ├── LAB 1/
@@ -35,8 +35,10 @@ CS21005/
 | [Lab 5](OOP%20LAB%20PROGRAMS/LAB%2005/) | Matrix diagonals, triangular regions, matrix properties and Fibonacci matrix exponentiation | Added |
 | [Lab 6](OOP%20LAB%20PROGRAMS/LAB%2006/) | Dictionary, quiz, student, employee and library management systems | Added |
 | [Lab 7](OOP%20LAB%20PROGRAMS/LAB%2007/) | Constructors, destructors, static members, inline functions, references, dynamic arrays and management systems | Added |
+| [Lab 8](OOP%20LAB%20PROGRAMS/LAB%2008/) | Time, contact/cart management, strings and statistics | Added |
 | [Lab 9](OOP%20LAB%20PROGRAMS/LAB%2009/) | Function overloading, operator overloading, fractions, complex numbers and bank account operations | Added |
-| [Lab 11](OOP%20LAB%20PROGRAMS/LAB%2011/) | Single, multilevel and multiple inheritance | Sheet organized |
+| [Lab 10](OOP%20LAB%20PROGRAMS/LAB%2010/) | Single, multiple, multilevel, hierarchical and diamond inheritance | Added |
+| [Lab 11](OOP%20LAB%20PROGRAMS/LAB%2011/) | Inheritance, polymorphism, progressive tax, virtual functions and virtual base classes | Added |
 
 ## How the OOP folders are organized
 
