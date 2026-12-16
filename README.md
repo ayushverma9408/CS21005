@@ -34,7 +34,7 @@ CS21005/
 | [Lab 5](OOP%20LAB%20PROGRAMS/LAB%2005/) | Matrix diagonals, triangular regions, matrix properties and Fibonacci matrix exponentiation | Added |
 | [Lab 6](OOP%20LAB%20PROGRAMS/LAB%2006/) | Dictionary, quiz, student, employee and library management systems | Added |
 | [Lab 7](OOP%20LAB%20PROGRAMS/LAB%2007/) | Constructors, destructors, static members, inline functions, references, dynamic arrays and management systems | Added |
-| [Lab 9](OOP%20LAB%20PROGRAMS/LAB%2009/) | Function overloading, operator overloading, fractions and complex numbers | Sheet organized |
+| [Lab 9](OOP%20LAB%20PROGRAMS/LAB%2009/) | Function overloading, operator overloading, fractions, complex numbers and bank account operations | Added |
 | [Lab 11](OOP%20LAB%20PROGRAMS/LAB%2011/) | Single, multilevel and multiple inheritance | Sheet organized |
 
 ## How the OOP folders are organized
