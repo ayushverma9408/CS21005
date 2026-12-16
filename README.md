@@ -21,7 +21,7 @@ CS21005/
 │
 ├── LAB PROGRAMS_/              # Earlier C programming work, preserved as-is
 │   ├── LAB 1/
-│   ├── LAB 2/
+│   ├── LAB 2/                 # Large numbers, string validation and password checks
 │   └── LAB 3/
 │
 └── README.md
@@ -62,7 +62,7 @@ g++ -std=c++17 filename.cpp -o program
 
 ## Legacy coursework
 
-The existing `LAB PROGRAMS_/` directory contains the earlier C programming Lab 1–3 files. They are intentionally preserved so that no previous coursework is lost. The current OOP work is kept separately under `OOP LAB PROGRAMS/`.
+The existing `LAB PROGRAMS_/` directory contains the earlier C programming Lab 1–3 files. They are intentionally preserved so that no previous coursework is lost. Lab 2 now includes a question-wise README with explanations, complexity notes, compile commands and viva revision. The current OOP work is kept separately under `OOP LAB PROGRAMS/`.
 
 ---
 
