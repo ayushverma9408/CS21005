@@ -16,7 +16,8 @@ CS21005/
 │   ├── LAB 07/                 # Constructors, destructors, static members and STL-based systems
 │   ├── LAB 08/                 # Time, contact/cart management, strings and statistics
 │   ├── LAB 09/                 # Function and operator overloading
-│   └── LAB 11/                 # Inheritance
+│   ├── LAB 10/                 # Single, multiple, multilevel and diamond inheritance
+│   └── LAB 11/                 # Existing inheritance coursework
 │
 ├── LAB PROGRAMS_/              # Earlier C programming work, preserved as-is
 │   ├── LAB 1/
