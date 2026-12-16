@@ -265,11 +265,11 @@ Dry run for 2⁵:
 Compile one file at a time because every program has its own `main()`.
 
 ```bash
-gcc -std=c11 -Wall -Wextra 3-MEMCMP.C -o program
+gcc -x c -std=c11 -Wall -Wextra 3-MEMCMP.C -o program
 ./program
 ```
 
-Use the matching filename for each question. On case-sensitive filesystems, preserve the filename's exact capitalization.
+Use the matching filename for each question. The `-x c` option tells GCC to compile the uppercase `.C` file as C rather than C++. Preserve exact filename capitalization on case-sensitive filesystems.
 
 ---
 
