@@ -13,6 +13,7 @@ CS21005/
 │   ├── LAB 04/                 # Arrays, number representation, strings and memory
 │   ├── LAB 05/                 # Matrix operations and matrix exponentiation
 │   ├── LAB 06/                 # Dictionary, quiz and information management systems
+│   ├── LAB 07/                 # Constructors, destructors, static members and STL-based systems
 │   ├── LAB 09/                 # Function and operator overloading
 │   └── LAB 11/                 # Inheritance
 │
@@ -31,6 +32,7 @@ CS21005/
 | [Lab 4](OOP%20LAB%20PROGRAMS/LAB%2004/) | Number representation, arrays, memory, large-number addition and strings | Added |
 | [Lab 5](OOP%20LAB%20PROGRAMS/LAB%2005/) | Matrix diagonals, triangular regions, matrix properties and Fibonacci matrix exponentiation | Added |
 | [Lab 6](OOP%20LAB%20PROGRAMS/LAB%2006/) | Dictionary, quiz, student, employee and library management systems | Added |
+| [Lab 7](OOP%20LAB%20PROGRAMS/LAB%2007/) | Constructors, destructors, static members, inline functions, references, dynamic arrays and management systems | Added |
 | [Lab 9](OOP%20LAB%20PROGRAMS/LAB%2009/) | Function overloading, operator overloading, fractions and complex numbers | Sheet organized |
 | [Lab 11](OOP%20LAB%20PROGRAMS/LAB%2011/) | Single, multilevel and multiple inheritance | Sheet organized |
 
