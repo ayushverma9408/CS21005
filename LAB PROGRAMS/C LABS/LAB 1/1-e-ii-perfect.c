@@ -11,7 +11,7 @@ int isPerfect(int n) {
     }
     return sum == n;
 }
-int perfectSeries(int n) {
+void perfectSeries(int n) {
     int i;
     for (i = 1; i <= n; i++) {
         if (isPerfect(i)) {
