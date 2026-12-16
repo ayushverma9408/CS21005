@@ -70,7 +70,7 @@ char *add(char s1[], char s2[])
 char *fib(int k)
 {
     static int n=6;
-    static char f[8196][1000]={"0", "1", "1", "2", "3", "5", "8"};
+    static char f[8196][2000]={"0", "1", "1", "2", "3", "5", "8"};
     char *res=NULL;
     if(k < 0 || k >= 8195)
     {
