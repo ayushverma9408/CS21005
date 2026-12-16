@@ -25,7 +25,7 @@ char *add(char s1[], char s2[])
 	x=strlen(s1);
 	y=strlen(s2);
 	char *s11=(char *)malloc((x+1)*sizeof(char));
-	char *s22=(char *)malloc((x+1)*sizeof(char));
+	char *s22=(char *)malloc((y+1)*sizeof(char));
 	strcpy(s11, s1);
 	strcpy(s22, s2);
 	rev(s11, x);
@@ -72,15 +72,21 @@ char *fib(int k)
     static int n=6;
     static char f[8196][1000]={"0", "1", "1", "2", "3", "5", "8"};
     char *res=NULL;
+    if(k < 0 || k >= 8195)
+    {
+        printf("Supported n range is 0 to 8194.\\n");
+        return "";
+    }
     if(k<=n)
     {
 		printf("%dth Fibonacci number is returned from the precomputed array in O(1) time complexity\n", k);
     	return f[k];
     }
-    for(int i=n; i<=k; i++)
+    for(int i=n; i<k; i++)
     {
 	    res=add(f[i], f[i-1]);
     	strcpy(f[i+1], res);
+        free(res);
     }
     n=k;
     return f[k];
