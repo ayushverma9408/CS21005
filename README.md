@@ -10,7 +10,7 @@ This repository is being organized as the **CS21005 Object Oriented Programming 
 ```text
 CS21005/
 ├── OOP LAB PROGRAMS/
-│   ├── LAB 04/                 # To be added when the Lab 4 sheet is provided
+│   ├── LAB 04/                 # Arrays, number representation, strings and memory
 │   ├── LAB 05/                 # Matrix operations and matrix exponentiation
 │   ├── LAB 09/                 # Function and operator overloading
 │   └── LAB 11/                 # Inheritance
@@ -28,7 +28,7 @@ CS21005/
 | Lab | Main concepts | Status |
 |---|---|---|
 | [Lab 4](OOP%20LAB%20PROGRAMS/LAB%2004/) | Number representation, arrays, memory, large-number addition and strings | Added |
-| [Lab 5](OOP%20LAB%20PROGRAMS/LAB%2005/) | Matrix operations, properties, matrix exponentiation | Sheet organized |
+| [Lab 5](OOP%20LAB%20PROGRAMS/LAB%2005/) | Matrix diagonals, triangular regions, matrix properties and Fibonacci matrix exponentiation | Added |
 | [Lab 9](OOP%20LAB%20PROGRAMS/LAB%2009/) | Function overloading, operator overloading, fractions and complex numbers | Sheet organized |
 | [Lab 11](OOP%20LAB%20PROGRAMS/LAB%2011/) | Single, multilevel and multiple inheritance | Sheet organized |
 
@@ -58,4 +58,4 @@ The existing `LAB PROGRAMS_/` directory contains the earlier C programming Lab 1
 
 ---
 
-*Lab 4 will be added after its original question sheet is available. No questions or solutions are being assumed in advance.*
+*Labs are organized with one source file per question and concept-focused revision notes.*
