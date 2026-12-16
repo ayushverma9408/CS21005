@@ -14,6 +14,7 @@ CS21005/
 │   ├── LAB 05/                 # Matrix operations and matrix exponentiation
 │   ├── LAB 06/                 # Dictionary, quiz and information management systems
 │   ├── LAB 07/                 # Constructors, destructors, static members and STL-based systems
+│   ├── LAB 08/                 # Time, contact/cart management, strings and statistics
 │   ├── LAB 09/                 # Function and operator overloading
 │   └── LAB 11/                 # Inheritance
 │
