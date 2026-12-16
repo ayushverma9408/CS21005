@@ -133,8 +133,8 @@ For `a + bi` and `c + di`:
 The overloaded operators return new Complex objects. C++ operator precedence means multiplication is evaluated before addition in `c1 + c2 * c3`; parentheses in the second expression control the grouping.
 
 For the supplied values:
-- `c1 + c2*c3 = -27 + 56i`
-- `(c1-c2)*(c2+c3) = -34 - 38i`
+- `c1 + c2*c3 = -9 + 61i`
+- `(c1-c2)*(c2+c3) = 4 - 44i`
 
 ## Q8. BankAccount
 
