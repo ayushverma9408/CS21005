@@ -1,69 +1,79 @@
-# CS21005 — Object Oriented Programming Laboratory
+# CS21005 — Programming Laboratory Work
 
 > B.Tech. Computer Science and Engineering  
-> NIT Silchar | Laboratory coursework and revision repository
+> NIT Silchar | Programming coursework and revision repository
 
-This repository is being organized as the **CS21005 Object Oriented Programming Laboratory**. Each lab sheet has its own folder, with programs separated by question and supporting notes added for quick revision.
+This repository keeps all programming laboratory work in one place, from the earlier C programming labs to the later C++ Object-Oriented Programming labs. Each lab has its own folder, with question-wise source files and revision notes where available.
 
 ## Repository structure
 
 ```text
 CS21005/
-├── OOP LAB PROGRAMS/
-│   ├── LAB 04/                 # Arrays, number representation, strings and memory
-│   ├── LAB 05/                 # Matrix operations and matrix exponentiation
-│   ├── LAB 06/                 # Dictionary, quiz and information management systems
-│   ├── LAB 07/                 # Constructors, destructors, static members and STL-based systems
-│   ├── LAB 08/                 # Time, contact/cart management, strings and statistics
-│   ├── LAB 09/                 # Function and operator overloading
-│   ├── LAB 10/                 # Single, multiple, multilevel and diamond inheritance
-│   └── LAB 11/                 # Inheritance, polymorphism and virtual base classes
-│
-├── LAB PROGRAMS_/              # Earlier C programming work, preserved as-is
-│   ├── LAB 1/
-│   ├── LAB 2/                 # Large numbers, string validation and password checks
-│   └── LAB 3/
+├── LAB PROGRAMS/
+│   ├── C LABS/
+│   │   ├── LAB 1/
+│   │   ├── LAB 2/
+│   │   └── LAB 3/
+│   │
+│   └── OOP LABS/
+│       ├── LAB 04/
+│       ├── LAB 05/
+│       ├── LAB 06/
+│       ├── LAB 07/
+│       ├── LAB 08/
+│       ├── LAB 09/
+│       ├── LAB 10/
+│       └── LAB 11/
 │
 └── README.md
 ```
 
-## OOP laboratory index
+## C programming labs
 
-| Lab | Main concepts | Status |
+| Lab | Folder | Main focus |
 |---|---|---|
-| [Lab 4](OOP%20LAB%20PROGRAMS/LAB%2004/) | Number representation, arrays, memory, large-number addition and strings | Added |
-| [Lab 5](OOP%20LAB%20PROGRAMS/LAB%2005/) | Matrix diagonals, triangular regions, matrix properties and Fibonacci matrix exponentiation | Added |
-| [Lab 6](OOP%20LAB%20PROGRAMS/LAB%2006/) | Dictionary, quiz, student, employee and library management systems | Added |
-| [Lab 7](OOP%20LAB%20PROGRAMS/LAB%2007/) | Constructors, destructors, static members, inline functions, references, dynamic arrays and management systems | Added |
-| [Lab 8](OOP%20LAB%20PROGRAMS/LAB%2008/) | Time, contact/cart management, strings and statistics | Added |
-| [Lab 9](OOP%20LAB%20PROGRAMS/LAB%2009/) | Function overloading, operator overloading, fractions, complex numbers and bank account operations | Added |
-| [Lab 10](OOP%20LAB%20PROGRAMS/LAB%2010/) | Single, multiple, multilevel, hierarchical and diamond inheritance | Added |
-| [Lab 11](OOP%20LAB%20PROGRAMS/LAB%2011/) | Inheritance, polymorphism, progressive tax, virtual functions and virtual base classes | Added |
+| 1 | [C Lab 1](LAB%20PROGRAMS/C%20LABS/LAB%201/) | Fundamental C programs, number properties, recursion and mathematical problems |
+| 2 | [C Lab 2](LAB%20PROGRAMS/C%20LABS/LAB%202/) | Number-to-words conversion, large Fibonacci and factorial, string validation |
+| 3 | [C Lab 3](LAB%20PROGRAMS/C%20LABS/LAB%203/) | String/memory functions, arrays, searching and series |
 
-## How the OOP folders are organized
+## C++ Object-Oriented Programming labs
 
-Each lab folder will contain:
-- **Programs** — one source file per question or clearly separated sub-question.
-- **README.md** — problem statements, concepts covered, compile/run commands and quick revision notes.
-- **Examples** — sample input/output or dry runs wherever useful.
+| Lab | Folder | Main concepts |
+|---|---|---|
+| 4 | [OOP Lab 4](LAB%20PROGRAMS/OOP%20LABS/LAB%2004/) | Number representation, arrays, memory, large-number addition and strings |
+| 5 | [OOP Lab 5](LAB%20PROGRAMS/OOP%20LABS/LAB%2005/) | Matrix operations, matrix properties and Fibonacci matrix exponentiation |
+| 6 | [OOP Lab 6](LAB%20PROGRAMS/OOP%20LABS/LAB%2006/) | Dictionary, quiz and information management systems |
+| 7 | [OOP Lab 7](LAB%20PROGRAMS/OOP%20LABS/LAB%2007/) | Constructors, destructors, static members, dynamic arrays and management systems |
+| 8 | [OOP Lab 8](LAB%20PROGRAMS/OOP%20LABS/LAB%2008/) | Time, contact/cart management, strings and statistics |
+| 9 | [OOP Lab 9](LAB%20PROGRAMS/OOP%20LABS/LAB%2009/) | Function and operator overloading |
+| 10 | [OOP Lab 10](LAB%20PROGRAMS/OOP%20LABS/LAB%2010/) | Single, multiple, multilevel, hierarchical and diamond inheritance |
+| 11 | [OOP Lab 11](LAB%20PROGRAMS/OOP%20LABS/LAB%2011/) | Inheritance, polymorphism, virtual functions and virtual base classes |
 
-## Language and compilation
+## Languages and compilation
 
-- Language: C++
-- Standard: C++17
-- Suggested compiler: g++
+### C labs
+Use a C compiler such as GCC:
 
-Compile and run a program:
+```bash
+gcc -std=c11 filename.c -o program
+./program
+```
+
+### C++ OOP labs
+Use C++17:
 
 ```bash
 g++ -std=c++17 filename.cpp -o program
 ./program
 ```
 
-## Legacy coursework
+## Folder conventions
 
-The existing `LAB PROGRAMS_/` directory contains the earlier C programming Lab 1–3 files. They are intentionally preserved so that no previous coursework is lost. Lab 2 now includes a question-wise README with explanations, complexity notes, compile commands and viva revision. The current OOP work is kept separately under `OOP LAB PROGRAMS/`.
+- Each lab is kept in its own numbered folder.
+- Programs are separated question-wise wherever practical.
+- Lab README files contain problem summaries, explanations, compile commands, complexity notes and viva revision where available.
+- Original C lab work and later C++ OOP work are grouped separately under the same parent folder; no lab content is intentionally discarded.
 
 ---
 
-*Labs are organized with one source file per question and concept-focused revision notes.*
+*One common location for all CS21005 programming laboratory work.*
