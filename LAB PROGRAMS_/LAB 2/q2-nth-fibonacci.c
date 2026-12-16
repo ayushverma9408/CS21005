@@ -101,7 +101,12 @@ int main()
         scanf("%d", &k);
         if(k<0)
             break;
-        printf("%dth Fibonacci number is %s\n\n", k, fib(k));
+        if(k>8194)
+        {
+            printf("Please enter n between 0 and 8194.\\n");
+            continue;
+        }
+        printf("%dth Fibonacci number is %s\\n\\n", k, fib(k));
     }
     return 0;
 }
