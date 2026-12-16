@@ -74,7 +74,7 @@ char *fib(int k)
     char *res=NULL;
     if(k < 0 || k >= 8195)
     {
-        printf("Supported n range is 0 to 8194.\\n");
+        printf("Supported n range is 0 to 8194.\n");
         return "";
     }
     if(k<=n)
