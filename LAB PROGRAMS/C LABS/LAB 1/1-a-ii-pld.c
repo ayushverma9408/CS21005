@@ -16,7 +16,7 @@ int isPalindrome(int n) {
         return 0;
     }
 }
-int palindromeSeries(int n) {
+void palindromeSeries(int n) {
     int i;
     for (i = 1; i <= n; i++) {
         if (isPalindrome(i)) {
