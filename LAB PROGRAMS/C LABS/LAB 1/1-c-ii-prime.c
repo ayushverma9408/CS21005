@@ -14,7 +14,7 @@ int isPrime(int n){
     }
     return 1;
 }
-int primeSeries(int n){
+void primeSeries(int n){
     int i;
     for(i=1;i<=n;i++){
         if(isPrime(i)){
