@@ -57,7 +57,7 @@ For a group from 1 to 999:
 
 **Complexity:** For d decimal digits, grouping and conversion takes O(d) time and O(d) output space.
 
-**Limits:** The current code has four base-1000 groups and scale words through Billion; its practical range is limited by the platform's `long` type and the four-group array. The minimum signed `long` value is a special case because negating it can overflow.
+**Limits:** The corrected program accepts values from -999,999,999,999 through 999,999,999,999. Four base-1000 groups are enough for this range, and the scale words extend through Billion. The minimum signed `long` value is a special case because negating it can overflow.
 
 ## 3. Q2 — Nth Fibonacci number for large n
 
@@ -89,7 +89,7 @@ This avoids recalculating all previous Fibonacci terms for every query.
 
 **Complexity:** F(n) has Θ(n) decimal digits. The cumulative digit additions through n take O(n²) digit operations; the stored table uses O(n²) characters up to the configured bound.
 
-**Configured input range:** 0–8194. The table entries have 1000 characters each, and the code explicitly rejects indices outside its supported range. This implementation is intended for the lab's large-number demonstration; it is not an unlimited arbitrary-precision library.
+**Configured input range:** 0–8194. The table entries have 2000 characters each, and the code explicitly rejects indices outside its supported range. This implementation is intended for the lab's large-number demonstration; it is not an unlimited arbitrary-precision library.
 
 ## 4. Q3 — Large factorial
 
