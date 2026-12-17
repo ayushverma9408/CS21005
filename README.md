@@ -1,8 +1,8 @@
-# CS21005 — Programming Laboratory Work
+# CS21005 — Object-Oriented Programming
 
 <p align="center">
   <strong>National Institute of Technology Silchar</strong><br>
-  B.Tech. Computer Science and Engineering · Programming and OOP coursework
+  B.Tech. Computer Science and Engineering · Third Semester · Professional Core
 </p>
 
 <p align="center">
@@ -13,24 +13,25 @@
 
 ## About
 
-This repository contains laboratory assignments, practical implementations, explanations, and experiment results for **Programming Laboratory Work (CS21005)**.
+This repository contains programming exercises and practical implementations associated with **Object-Oriented Programming (CS21005)**. The official course is a third-semester Professional Core course; the repository preserves its existing C foundation exercises and C++ OOP practicals.
 
-**Repository focus:** A consolidated collection of foundational C programming exercises and C++ object-oriented programming practicals.
+**L–T–P–C:** `2-0-2-3`  
+**Prerequisite:** Programming and Data Structure  
+**Primary language:** C++ (the repository also retains earlier C programming exercises)
 
-**Primary tools/language:** C for the earlier programming labs; C++17 for OOP labs
+## Official syllabus (NIT Silchar)
 
-**L–T–P–C:** Not stated in this README
+**Unit I — Fundamentals of C++ and OOP:** Introduction to C++; program structure; C vs. C++; tokens, identifiers, keywords and data types; input/output; control statements and loops; introduction to OOP.
 
-## Topics covered
+**Unit II — Classes, Objects and Constructors:** Class and object creation; access specifiers; member functions; constructors and destructors; constructor types; static data members and member functions; scope resolution operator.
 
-- C fundamentals, control flow and mathematical programming problems
-- Recursion, number properties and string processing
-- Arrays, memory and standard library functions
-- C++ classes, objects, constructors and destructors
-- Dynamic memory, static members and data management
-- Function and operator overloading
-- Single, multiple, multilevel and hierarchical inheritance
-- Polymorphism, virtual functions and virtual base classes
+**Unit III — Inheritance and Polymorphism:** Inheritance and its types; constructors/destructors in inheritance; function and operator overloading; virtual functions; runtime polymorphism; base-class pointers and derived-class objects.
+
+**Unit IV — Advanced OOP and File Handling:** Function and class templates; exception handling; STL introduction (`vector`, `list`, `map`); file handling with `ifstream`, `ofstream`, and `fstream`; real-world OOP applications.
+
+## Repository practice coverage
+
+The existing lab index preserves the C foundation exercises and C++ practicals already organized in this repository. The official course outline above is the authoritative theory syllabus; individual lab sheets determine the exact practical questions.
 
 ## Repository structure
 
